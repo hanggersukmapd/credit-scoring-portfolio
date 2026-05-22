@@ -8,7 +8,7 @@
 ## 📌 Project Overview
 This project is an end-to-end **Machine Learning Web Application** designed to predict credit risk and assess loan eligibility for Peer-to-Peer (P2P) Lending platforms. By leveraging historical financial data and advanced ensemble learning algorithms, this engine automates the credit scoring process, minimizing Non-Performing Loans (NPL) while maximizing decision efficiency.
 
-**Live Demo:** [Insert Your Streamlit App Link Here]
+**Live Demo:** [[Click Here](https://credit-scoring-portfolio-cajlusvg7ksejfqmczgov5.streamlit.app/#ai-driven-credit-risk-dashboard)]
 
 ## ⚙️ Key Features
 * **Interactive Dashboard:** A user-friendly sidebar interface for credit analysts to input applicant financial metrics (Requested Amount, Income, Expense, Default History).
